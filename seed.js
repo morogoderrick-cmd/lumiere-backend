@@ -28,4 +28,3 @@ const products = [
   } else console.log("Set ADMIN_EMAIL and a 10+ character ADMIN_PASSWORD in .env to create the admin login.");
   await mongoose.disconnect();
 })().catch(e => { console.error(e); process.exit(1); });
-
