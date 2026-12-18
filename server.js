@@ -179,4 +179,3 @@ const PORT = process.env.PORT || 4000;
 mongoose.connect(process.env.MONGODB_URI)
   .then(() => app.listen(PORT, () => console.log("LUMIÈRE API running on port " + PORT + " · admin at /admin")))
   .catch(e => { console.error("MongoDB connection failed:", e.message); process.exit(1); });
-
